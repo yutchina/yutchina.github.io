@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am currently working at **Xiaohongshu** in Shanghai. I received my master’s degree from Wuhan University, where I was supervised by [Prof. Hui Feng](https://maths.whu.edu.cn/info/1300/10007.htm). Previously, I worked on multimodal understanding and generation under the guidance of [Prof. Kaiyang Zhou](https://kaiyangzhou.github.io/) and [Prof. Shuai Yang](https://williamyang1991.github.io/). My research interests include **multimodal learning** and **latent space reasoning**.
+I received my master’s degree from Wuhan University, where I was supervised by [Prof. Hui Feng](https://maths.whu.edu.cn/info/1300/10007.htm). Previously, I worked on multimodal understanding and generation under the guidance of [Prof. Kaiyang Zhou](https://kaiyangzhou.github.io/) and [Prof. Shuai Yang](https://williamyang1991.github.io/). My research interests include **multimodal learning** and **latent space reasoning**.
 
 # 🔥 News
 - *2026.05*: &nbsp;🎉🎉 A paper has been accepted by ICML.
@@ -35,7 +35,7 @@ I am currently working at **Xiaohongshu** in Shanghai. I received my master’s 
 
 DAPT: Domain-Aware Prompt-Tuning for Multimodal Fake News Detection
 
-**Yu Tong$^\dagger$**, Weihai Lu$^\dagger$, Xiaoxi Cui, Yifan Mao, Zhejun Zhao 
+**Yu Tong$^\dagger$**, Weihai Lu$^\dagger$, xi Cui, Yifan Mao, Zhejun Zhao 
 
 ($\dagger$ means equal contribution to this work)
 
@@ -137,7 +137,6 @@ Under Review
 - *2020.09 - 2024.06*, B.S. degree, Anhui University. (GPA: 4.27/5.00)
 
 # 💻 Internships
-- *2025.12 - 2026.06*, XIAOHONGSHU, China.
 - *2025.01 - 2025.08*, HKBU, China.
 - *2024.06 - 2024.12*, [SUSTech](https://stat-ds.sustech.edu.cn/), China.
 
